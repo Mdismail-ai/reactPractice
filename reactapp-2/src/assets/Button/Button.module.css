@@ -1,0 +1,11 @@
+
+.box {
+  height: 20vh;
+  width: 20vh;
+  background-color: pink;
+  border-radius: 1vh;
+}
+.btn{
+    background-color: bisque;
+    border-radius: 10vh;
+}
